@@ -69,3 +69,4 @@ button{display:block!important;margin-bottom:10px}
 
 .gallery img{aspect-ratio:1.61}
 .gallery figure:last-child img{object-position:50% 16%}
+h1 a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.15em}h1 a:hover{opacity:.75}
